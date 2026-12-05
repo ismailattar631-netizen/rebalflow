@@ -22,6 +22,7 @@ export default function SiteFooter() {
         <div>
           <h4>Company</h4>
           <a href="/about">About</a>
+          <a href="/blog">Blog</a>
           <a href="/contact">Contact</a>
           <a href="/#faq">FAQ</a>
         </div>

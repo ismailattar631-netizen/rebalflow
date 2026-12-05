@@ -15,7 +15,7 @@ export default function SiteHeader() {
               <a href="/services/prompt-packs">Prompt Packs</a>
             </div>
           </div>
-          <a href="/#process">Process</a>
+          <a href="/blog">Blog</a>
           <a href="/about">About</a>
           <a href="/contact">Contact</a>
         </nav>
