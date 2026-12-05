@@ -1,4 +1,4 @@
-const CONTACT_EMAIL = "hello@rebalflow.com";
+const CONTACT_EMAIL = "rebalflow@gmail.com";
 
 const services = [
   {
