@@ -30,6 +30,7 @@ export const metadata = {
   },
   twitter: { card: "summary_large_image", title, description },
   robots: { index: true, follow: true },
+  verification: { google: "PVriAec2pKtWPxI5qIx9uKkw0WPHRvL65tJL_k6yJg4" },
 };
 
 export const viewport = {
