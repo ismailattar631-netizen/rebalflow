@@ -1,3 +1,6 @@
+import SiteHeader from "./components/SiteHeader";
+import SiteFooter from "./components/SiteFooter";
+
 export const metadata = {
   title: "Page not found — Rebalflow",
   robots: { index: false, follow: true },
@@ -5,6 +8,8 @@ export const metadata = {
 
 export default function NotFound() {
   return (
+    <>
+    <SiteHeader />
     <main className="section" style={{ minHeight: "80vh", display: "grid", placeItems: "center", textAlign: "center" }}>
       <div className="container narrow">
         <span className="pill">404</span>
@@ -17,5 +22,7 @@ export default function NotFound() {
         <a href="/" className="btn btn-primary">Go to homepage</a>
       </div>
     </main>
+    <SiteFooter />
+    </>
   );
 }

@@ -1,15 +1,19 @@
 import ContactForm from "./ContactForm";
+import SiteHeader from "./components/SiteHeader";
+import SiteFooter from "./components/SiteFooter";
 
 const CONTACT_EMAIL = "rebalflow@gmail.com";
 
 const services = [
   {
     icon: "🎬",
+    href: "/services/ai-ugc-video-ads",
     title: "AI UGC Video Ads",
     text: "Authentic creator-style video ads with realistic AI presenters — testimonials, unboxings, reviews and problem/solution hooks.",
   },
   {
     icon: "📦",
+    href: "/services/product-video-ads",
     title: "Product Showcase Videos",
     text: "Cinematic product shots and lifestyle scenes for e-commerce, launches and marketplace listings — no studio needed.",
   },
@@ -20,6 +24,7 @@ const services = [
   },
   {
     icon: "🧠",
+    href: "/services/prompt-packs",
     title: "Prompt Packs",
     text: "Ready-to-use prompt packs for AI video and image tools, tuned for ads, products and social content.",
   },
@@ -99,21 +104,7 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <header className="nav">
-        <div className="container nav-inner">
-          <a href="#top" className="logo" aria-label="Rebalflow home">
-            <span className="logo-mark">R</span>
-            <span>Rebalflow</span>
-          </a>
-          <nav className="nav-links" aria-label="Main">
-            <a href="#services">Services</a>
-            <a href="#process">Process</a>
-            <a href="#packages">Packages</a>
-            <a href="#faq">FAQ</a>
-          </nav>
-          <a href="#contact" className="btn btn-primary btn-sm">Get a quote</a>
-        </div>
-      </header>
+      <SiteHeader />
 
       <main id="top">
         <section className="hero">
@@ -183,6 +174,11 @@ export default function Home() {
                   <div className="card-icon">{s.icon}</div>
                   <h3>{s.title}</h3>
                   <p>{s.text}</p>
+                  {s.href && (
+                    <a href={s.href} className="card-link">
+                      Learn more →
+                    </a>
+                  )}
                 </article>
               ))}
             </div>
@@ -284,15 +280,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="footer">
-        <div className="container footer-inner">
-          <a href="#top" className="logo">
-            <span className="logo-mark">R</span>
-            <span>Rebalflow</span>
-          </a>
-          <p>© {new Date().getFullYear()} Rebalflow. AI UGC ads for brands.</p>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   );
 }
