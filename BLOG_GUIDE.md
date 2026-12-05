@@ -1,6 +1,6 @@
 # Rebalflow blog: how posts are published
 
-This file is the playbook for the daily blog post on rebalflow.com. Follow it exactly.
+This file is the playbook for the blog on rebalflow.com. A new post goes out once every 3 days. Quality beats frequency: every post should be the most useful page on the internet for its specific question. Follow this exactly.
 
 ## Where things live
 
@@ -28,12 +28,15 @@ The slug is taken from the file name after the date. Use lowercase words joined 
 ## Topic rules
 
 - Niche: AI UGC ads and the tools, platforms and tactics around them (AI video tools, avatars, ad platform policy, creative testing, hooks, scripts, e-commerce video, AI prompts for ads).
-- Pick something genuinely new or trending in the last 7–14 days: a tool launch or update, a platform policy change, a new feature in Meta/TikTok/Google/YouTube ads, new data or research. Check the web first.
+- Pick something genuinely new or trending in the last 2–3 weeks: a tool launch or update, a platform policy change, a new feature in Meta/TikTok/Google/YouTube ads, new data or research. Check the web first.
 - Before choosing, list existing posts in `content/posts/` and do not repeat a topic or angle already covered. A follow-up on a changed situation is fine if it adds new facts.
 
 ## Writing rules (this is what makes it read like a person wrote it)
 
-- 1,200–1,800 words. Every section has to earn its place; no padding.
+- 1,500–2,200 words. Every section has to earn its place; no padding.
+- Depth over breadth: answer one specific question completely. Go further than the top Google results do: a worked example, a comparison table, exact settings or steps, real limitations and gotchas.
+- Use at least 3 strong primary sources, and cross-check any number in two places where possible.
+- Pick one main search query the post should rank for and use it naturally in the title, first paragraph, one H2 and the description. No keyword stuffing.
 - Write like a practitioner talking to another practitioner: plain words, short and long sentences mixed, an opinion where one is warranted. First person plural ("we") is fine for advice and general practice.
 - Open with the situation and why it matters now. No "In today's fast-paced digital landscape", no "Let's dive in", no "In conclusion", no "game-changer", "unlock", "elevate", "seamless", "leverage", "revolutionize", "delve".
 - Use H2 sections, short paragraphs, a table or numbered checklist when it genuinely helps.
