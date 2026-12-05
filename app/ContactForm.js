@@ -30,6 +30,9 @@ export default function ContactForm({ email }) {
       if (res.ok && String(json.success) === "true") {
         setStatus("sent");
         form.reset();
+        if (typeof window !== "undefined" && typeof window.gtag === "function") {
+          window.gtag("event", "generate_lead", { form_name: "contact" });
+        }
       } else {
         setStatus("error");
       }

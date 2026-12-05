@@ -1,4 +1,7 @@
+import Script from "next/script";
 import "./globals.css";
+
+const GA_ID = "G-QG28XNL0NC";
 
 const title = "Rebalflow — AI UGC Ads Agency for Brands";
 const description =
@@ -36,7 +39,16 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+        <Script id="ga4" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_ID}');`}
+        </Script>
+      </body>
     </html>
   );
 }
