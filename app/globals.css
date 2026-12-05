@@ -172,6 +172,12 @@ details p { color: var(--muted); margin-top: 12px; }
 .contact-form input:focus, .contact-form textarea:focus { border-color: var(--violet); }
 .contact-form input[name="brand"], .contact-form textarea, .contact-form button { grid-column: 1 / -1; }
 .small { font-size: .9rem; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-msg { max-width: 600px; margin: 24px auto 18px; padding: 16px 18px; border-radius: 12px; font-weight: 600; }
+.form-msg.ok { background: rgba(52, 211, 153, .12); border: 1px solid rgba(52, 211, 153, .4); color: #6ee7b7; }
+.form-msg.err { grid-column: 1 / -1; margin: 0; background: rgba(255, 92, 138, .1); border: 1px solid rgba(255, 92, 138, .35); color: #ffb3c7; font-weight: 500; }
+.form-msg a { color: inherit; text-decoration: underline; }
+.btn:disabled { opacity: .6; cursor: wait; transform: none; }
 .small a { color: var(--pink); }
 
 /* Footer */

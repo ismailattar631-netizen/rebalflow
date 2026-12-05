@@ -1,3 +1,5 @@
+import ContactForm from "./ContactForm";
+
 const CONTACT_EMAIL = "rebalflow@gmail.com";
 
 const services = [
@@ -273,13 +275,7 @@ export default function Home() {
             <div className="cta-box">
               <h2>Ready for ads that actually get watched?</h2>
               <p>Send us your product link and goal. We’ll reply with ideas and a quote.</p>
-              <form className="contact-form" action={`mailto:${CONTACT_EMAIL}`} method="post" encType="text/plain">
-                <input name="name" placeholder="Your name" required aria-label="Your name" />
-                <input name="email" type="email" placeholder="Work email" required aria-label="Work email" />
-                <input name="brand" placeholder="Brand / product link" aria-label="Brand or product link" />
-                <textarea name="message" rows={4} placeholder="What do you need? (e.g. 5 UGC ads for TikTok)" aria-label="Message" />
-                <button type="submit" className="btn btn-primary btn-block">Send request</button>
-              </form>
+              <ContactForm email={CONTACT_EMAIL} />
               <p className="small">
                 Or email us directly at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
               </p>
