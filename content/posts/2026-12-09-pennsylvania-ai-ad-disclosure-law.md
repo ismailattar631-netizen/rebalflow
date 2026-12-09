@@ -22,6 +22,8 @@ If you run AI UGC ads in the US, some of your impressions land in Pennsylvania: 
 
 ## What Pennsylvania's AI ad disclosure law actually says
 
+![Pennsylvania General Assembly page for 2026 Act 99, the Artificial Intelligence Deceptive Advertising Act, enacted October 22, 2026](/blog/pennsylvania-ai-ad-disclosure-law/pa-act-99-statute.jpg "Screenshot: Pennsylvania General Assembly, '2026 Act 99'")
+
 According to the [bill history for SB 806](https://www.palegis.us/legislation/bills/2025/sb806), the Senate passed it 48–2 on June 10, 2026, the House passed it 163–40 on October 7, and Governor Shapiro signed it on October 22. It takes effect 60 days after enactment, which is December 21.
 
 ![Section 4 of Pennsylvania Act 99 showing the disclosure requirement and exceptions](/blog/pennsylvania-ai-ad-disclosure-law/pa-act-99-section-4-disclosure.jpg "Screenshot: Pennsylvania General Assembly, '2026 Act 99', Section 4")
